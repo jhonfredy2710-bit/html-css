@@ -1,0 +1,30 @@
+body{background-color:antiquewhite;justify-self: unset;
+}
+h2{background-color: aqua;
+    font-display: block;
+    align-items: center;
+justify-content: space-around;
+text-align: center;
+width: 1200px;
+height: 40px;
+}
+
+.pet{
+display:flex;
+gap: 20px;
+align-items: center ;
+background-color: aqua;
+font-size:xx-large;
+width: 1200px;
+ height: 50px;
+justify-content: center ;
+font-display: block;
+}
+
+
+.tarjeta{
+display:grid;grid-template-columns: max-content;flex-wrap: wrap
+}
+.tarjeta-img{
+    display: flex;content:icon;
+}
