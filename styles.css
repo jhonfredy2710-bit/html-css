@@ -35,3 +35,30 @@ text-align: center;
 font-size: larger;
 color: rgb(7, 7, 126);
 }
+
+@media (max-width: 600px) {
+.nav{
+    flex-direction: column;
+}
+.project{
+    grid-template-columns: 1fr;
+}
+}
+
+@media (max-width: 1024px) {
+.project{
+    grid-template-columns: repeat(2, 1fr);
+ }
+}
+
+.nav {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.proyectos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
