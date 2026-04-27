@@ -1,37 +1,54 @@
-#title{
-color: red;
-font-size:x-large;
-font-family: 'Courier New', Courier, monospace;
+html{font-family: "Montserrat", sans-serif;}
 
-}
-span {
-color: blueviolet;
-background-color: burlywood;
-justify-content: center;
-align-items: center;
-text-align: center;
-font-size: larger;
-font-family: 'Courier New', Courier, monospace;
+h1{font-size: 3rem ;color: brown;background-color: rgb(3, 215, 3); 
 }
 
-body {background-color: beige;}
-
-header{
-display: flex;justify-content:center;
-align-items: center center;
+h1{display: flex;
+justify-content: center;align-items: center; height: auto;
 }
 
-section{
-display: grid;
-grid-template-columns:auto;
-gap: 15px;
+
+h4{font-size: 2rem; display: flex;justify-content: center;
 }
 
-label{
-display: inline;
-justify-content: center;
-align-items: center;
-text-align: center;
-font-size: larger;
-color: rgb(7, 7, 126);
+p{font-size: 1rem;
 }
+
+ol{ font-size: 21px; color: white; 
+}
+
+h4{color: green;background-color: yellow;
+}
+
+li{color:rgb(217, 255, 0);background-color: red; display: inline; justify-content: center; align-items: center;height: auto;
+}
+
+.content{display:flex;justify-content: center;background-color: aqua;
+}
+
+.inline{
+  display:grid; align-items: center;block-size: 30px;
+  background-color: aqua; width: 370px;
+  height: 170px;
+  margin: 0 auto;
+  text-align: center;font-size: 2rem;
+  padding: 20px 1px;
+
+}
+
+.inline{width: %; right: 0; top: 0;
+    border:solid 0px black;
+}
+
+
+th{text-decoration-line: underline; font-size: xx-large;}
+
+#Cienaga-de-malloquin{grid-column-start:if}
+
+
+html{background-image: url(https://zonacero.com/sites/default/files/styles/1280_x_530_noticia_interna/public/2026-03/barranquilla-panoramica_0.jpg?h=5b4c1cbe&itok=CQLU6X63);
+background-size: cover;
+background-position: center center;
+background-attachment: fixed;
+margin:0;
+height: 100vh;}
